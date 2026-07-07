@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AddLink
 import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Phone
@@ -97,6 +98,7 @@ fun Idcard(){
         ContactRow(Icons.Default.Email,"Ahmedelkholy2404@gmail.com")
         ContactRow(Icons.Default.Phone,"+201211611084")
         ContactRow(Icons.Default.LocationOn,"Egypt,Cairo")
+        ContactRow(Icons.Default.AddLink,"Ahmed-Elkholy04")
 
     }
 
